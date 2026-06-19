@@ -1,0 +1,3 @@
+/mnt/f/open-bus-route-finder/open-bus-route-finder/build/CMakeFiles/open_bus_route_finder.dir
+/mnt/f/open-bus-route-finder/open-bus-route-finder/build/CMakeFiles/edit_cache.dir
+/mnt/f/open-bus-route-finder/open-bus-route-finder/build/CMakeFiles/rebuild_cache.dir
